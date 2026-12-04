@@ -32,7 +32,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: November 7, 2026</p>
+  <p class="updated">Last updated: December 5, 2026</p>
 
   <div class="summary">
     <p><strong>The short version</strong></p>
@@ -40,7 +40,8 @@
       <li>Your usage, blocked apps, plans, quiz answers and unlock reasons stay on your phone.</li>
       <li>We have no accounts, so we never ask for your name or email to use the app.</li>
       <li>We collect limited analytics about how the app itself is working, and our subscription provider handles your purchase status.</li>
-      <li>We don't sell your data or use it for advertising.</li>
+      <li>We don't sell your data. To measure our own ads, Meta learns when the app is installed or opened and when you start a trial or subscribe, and Apple tells us if an Apple Ads ad led you to the app. Your usage and Screen Time data are never part of this.</li>
+      <li>The app asks before tracking you. If you say no, Meta only uses this for grouped, anonymous ad measurement.</li>
     </ul>
   </div>
 
@@ -73,36 +74,51 @@
         <td>To give you access to what you paid for and to restore purchases. Necessary to perform our contract with you.</td>
         <td>RevenueCat and Apple</td>
       </tr>
+      <tr>
+        <td><strong>Ad attribution:</strong> if you installed the app after tapping an Apple Ads ad in the App Store, which campaign, ad group and search keyword it was. Apple provides this through its AdServices framework. Nothing about your apps or Screen Time is included.</td>
+        <td>To measure which of our ads bring people who find the app useful. Our legitimate interest in advertising our app efficiently.</td>
+        <td>RevenueCat and Apple</td>
+      </tr>
+      <tr>
+        <td><strong>Meta ad measurement:</strong> that the app was installed and opened, and when you start a trial, subscribe or renew, with the plan and price. Sent with Meta's anonymous app ID, a random anonymous ID, your device's vendor ID, IP address and device and system details, and, only if you allow tracking, your device's advertising identifier (IDFA). Meta's software in the app also sends Meta its own diagnostics, such as crash reports. Nothing about your apps or Screen Time is included.</td>
+        <td>To learn which of our ads on Facebook and Instagram bring people to the app, and to show our ads to people more likely to find it useful. If you allow tracking, based on your consent. If you don't, Meta uses the events only for grouped, anonymous measurement, based on our legitimate interest in advertising our app efficiently.</td>
+        <td>Meta, directly from the app and through RevenueCat</td>
+      </tr>
     </tbody>
   </table>
   </div>
   <p>Like any internet service, these providers receive your IP address when the app connects to them. We don't use it to identify you.</p>
-  <p>Analytics never include your usage, quiz answers, unlock reasons, or the names of apps you block. We don't use these IDs to track you across other companies' apps or websites.</p>
+  <p>Analytics and ad measurement never include your usage, quiz answers, unlock reasons, or the names of apps you block.</p>
+  <p><strong>Tracking.</strong> Before the paywall, the app asks whether you allow tracking. If you allow it, Meta can link the app's install and your trial or subscription to the Meta ad you saw, using your advertising identifier, and combine this with what Meta knows from other apps and websites. If you don't, the app still works the same; Meta doesn't receive your advertising identifier, and uses events only for grouped, anonymous measurement through Apple's privacy-preserving ad attribution. You can change your answer at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong>.</p>
+  <p>If you installed the app from an Apple Ads ad, RevenueCat receives which campaign it was, to measure our ads. This uses Apple's own ad attribution and doesn't depend on your tracking choice. If you didn't come from an Apple Ads ad, there's nothing to report.</p>
   <p>Payments are handled entirely by Apple. We never see your payment details. Apple's handling of your data is covered by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
   <h2>Our providers</h2>
   <ul>
     <li><a href="https://posthog.com/privacy">PostHog</a>, for product analytics</li>
-    <li><a href="https://www.revenuecat.com/privacy">RevenueCat</a>, for subscription management</li>
+    <li><a href="https://www.revenuecat.com/privacy">RevenueCat</a>, for subscription management and measuring our ads</li>
+    <li><a href="https://www.facebook.com/privacy/policy/">Meta Platforms Ireland Ltd.</a>, for measuring our ads on Facebook and Instagram</li>
   </ul>
-  <p>These providers process data on our behalf, under contract. Some of this processing happens in the United States. Where data leaves the European Economic Area, we rely on safeguards required by law, such as the European Commission's Standard Contractual Clauses.</p>
+  <p>PostHog and RevenueCat process data on our behalf, under contract. For ad measurement, Meta acts as a joint controller with us, and also handles the data under its own privacy policy. Some of this processing happens in the United States. Where data leaves the European Economic Area, we rely on safeguards required by law, such as the European Commission's Standard Contractual Clauses.</p>
 
   <h2>How long we keep it</h2>
   <ul>
     <li><strong>On your phone:</strong> until you use Delete my data or delete the app.</li>
     <li><strong>Analytics:</strong> about 1 year. Our provider deletes expired events in batches, so some may remain a little longer.</li>
+    <li><strong>Meta ad measurement:</strong> as set by Meta's own privacy policy. Meta's ad reports to us are grouped and don't identify you.</li>
     <li><strong>Subscription records:</strong> for as long as needed to provide your subscription, and afterwards as required for accounting, tax and legal reasons.</li>
   </ul>
 
   <h2>Your choices and rights</h2>
   <p>To erase everything stored on your phone, open <strong>Me → Delete my data</strong> in the app. This also lifts all blocks, clears the app's pending notifications and resets your anonymous analytics ID. Deleting your data doesn't cancel your subscription. To do that, go to your Apple account's subscription settings.</p>
-  <p>Delete my data can't erase analytics events or purchase records already sent to our providers. These aren't tied to your name, so we may need help identifying them. Contact us and we'll do what we can.</p>
+  <p>Delete my data can't erase analytics events, purchase records or ad measurement events already sent to our providers or to Meta. These aren't tied to your name, so we may need help identifying them. Contact us and we'll do what we can.</p>
   <p>If you're in the EEA or UK, you have the right to access, correct, delete, restrict or object to the processing of your personal data, and to data portability. You can also complain to a data protection authority. In Bulgaria, that's the <a href="https://cpdp.bg/en/">Commission for Personal Data Protection</a>. To exercise a right, email us. Other privacy laws may give you similar rights wherever you live.</p>
 
   <h2>Permissions</h2>
   <ul>
     <li><strong>Screen Time:</strong> needed to block the apps you choose. You can turn it off in iPhone Settings, and blocks stop.</li>
     <li><strong>Notifications:</strong> used for unlock requests, reminders and summaries. These are created on your phone, not sent from our servers.</li>
+    <li><strong>Tracking:</strong> lets Meta link your install and subscription to the Meta ad you saw. Optional; the app works the same either way. Change it in iPhone Settings → Privacy &amp; Security → Tracking.</li>
   </ul>
 
   <h2>Children</h2>
