@@ -32,13 +32,15 @@
     <main class="legal">
         <p class="legal-eyebrow">Gleam</p>
         <h1>Privacy Policy</h1>
-        <p class="legal-meta">Effective December 17, 2026</p>
+        <p class="legal-meta">Effective December 24, 2026</p>
 
         <div class="legal-callout">
             <strong>The short version:</strong> Gleam looks at your photos and videos only to show them to you, one card
             at a time, on your phone. Your photos never leave your device, and we never see them. There are no accounts. If you buy
-            Gleam Pro, purchase information is used to unlock it. On Android, the free plan shows ads from Google (see
-            section 1.5). The iPhone App has no ads.
+            Gleam Pro, purchase information is used to unlock it. To see how the App is used and which of our Google ads
+            lead to purchases, the App sends anonymous usage events to Google Analytics for Firebase (see section 1.6),
+            never your photos. On Android, the free plan shows ads from Google (see section 1.5). The iPhone App has no
+            ads.
         </div>
 
         <p>
@@ -92,9 +94,9 @@
         <ul>
             <li>Your photos, videos, or anything about what is in them.</li>
             <li>Your name, email address, phone number, contacts or precise location.</li>
-            <li>Usage analytics or crash reports of our own.</li>
-            <li>On iPhone: advertising identifiers. The iPhone App has no ads and does not track you across other apps or
-                websites.</li>
+            <li>Crash reports of our own.</li>
+            <li>On iPhone: advertising identifiers. The iPhone App has no ads, doesn&apos;t ask to track you and does not
+                track you across other apps or websites.</li>
         </ul>
 
         <h3>1.5 Ads on Android (free plan only)</h3>
@@ -122,6 +124,33 @@
             settings. Google&apos;s use of this information is governed by its own privacy policy; see
             <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that
                 use its services</a>.
+        </p>
+
+        <h3>1.6 App analytics (Google Analytics for Firebase)</h3>
+        <p>
+            On iPhone and Android, the App uses Google Analytics for Firebase, a service of Google, to understand how
+            people use the App and to measure which of our Google ads lead to purchases. It sends events such as:
+        </p>
+        <ul>
+            <li>onboarding steps reached and whether you allowed photo access (granted, limited or denied);</li>
+            <li>the screens you open, which decks you open and when a free user reaches a Pro deck or the daily limit;</li>
+            <li>when you finish a cleanup, with counts only: how many items you deleted and kept, and the space freed;</li>
+            <li>on Android, when you watch a rewarded ad to the end;</li>
+            <li>paywall views, purchases (with the plan and price), cancelled or failed purchases and restores;</li>
+            <li>your plan (free or Pro) and the App&apos;s language.</li>
+        </ul>
+        <p>
+            Firebase also records events on its own, such as the first time the App is opened, how long it&apos;s in use,
+            App updates and in-app purchases. Events are sent with Firebase&apos;s random app instance ID, the App version,
+            device and system details, and an approximate location (country or city) that Google works out from your IP
+            address. On Android, they may also include your device&apos;s advertising ID. On iPhone, no advertising
+            identifier is collected. Events never include your photos or videos, their names, or anything about what is
+            in them.
+        </p>
+        <p>
+            On Android, the choices you make in Google&apos;s consent form (section 1.5) also apply to Firebase: if you
+            don&apos;t consent, Google doesn&apos;t use the events for personalized advertising. To stop analytics
+            entirely, delete the App, or email us and we&apos;ll help with any events already sent.
         </p>
 
         <h2>2. Where your data is processed and stored</h2>
@@ -169,13 +198,24 @@
                             installed from (for example, the App Store, Google Play or a test version)</td>
                         <td>Validating purchases and unlocking Pro features</td>
                     </tr>
+                    <tr>
+                        <td>Google Analytics for Firebase (Google Ireland Limited)</td>
+                        <td>App usage and purchase events, a random app instance ID, App version, device and system
+                            details, approximate location from your IP address and, on Android, your advertising ID and
+                            consent choices, as described in section 1.6</td>
+                        <td>Understanding how the App is used and measuring which of our Google ads lead to
+                            purchases</td>
+                    </tr>
                 </tbody>
             </table>
         </div>
         <p>
             When the App asks you to rate it, your phone shows Apple&apos;s or Google&apos;s own rating prompt; we don&apos;t see whether or how
-            you rate it unless you leave a public review. We do not sell or rent your personal information. The only data used
-            for advertising is what Google AdMob receives on the Android free plan, as described in section 1.5. RevenueCat&apos;s privacy policy is available at
+            you rate it unless you leave a public review. We do not sell or rent your personal information. Data is used for
+            advertising only in two ways: Google AdMob shows ads on the Android free plan (section 1.5), and Google uses
+            Firebase events to measure which of our own Google ads lead to installs and purchases (section 1.6).
+            Google processes Firebase data on our behalf; when Google uses Firebase data to
+            measure our Google ads, it does so under the Google Ads data processing terms and its own privacy policy. RevenueCat&apos;s privacy policy is available at
             <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>, Apple&apos;s at
             <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>, and Google&apos;s at
             <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.
@@ -197,8 +237,14 @@
         <p>
             Purchase records held by Apple, Google and RevenueCat are kept as long as needed to provide your purchase and to
             meet legal and accounting obligations. Data that Google AdMob receives is kept under Google&apos;s own
-            retention policies. To ask for your RevenueCat purchase record to be deleted, contact us at the
+            retention policies. Google Analytics for Firebase keeps events for up to 14 months, after which Google
+            deletes them. To ask for your RevenueCat purchase record to be deleted, contact us at the
             address below.
+        </p>
+        <p>
+            Delete my data can&apos;t erase analytics events or purchase records already sent to Google or RevenueCat.
+            These aren&apos;t tied to your name, so we may need help identifying them. Contact us and we&apos;ll do what we
+            can.
         </p>
 
         <h2>5. Security</h2>
@@ -213,10 +259,12 @@
             Depending on where you live, including the EU/EEA, the UK and California, you may have the right to access,
             correct, delete or receive a copy of your personal data, to object to or restrict its processing, and to
             complain to a data protection authority. Because your photos and progress never leave your device, you
-            control them directly. For your purchase record, email us at
+            control them directly. For your purchase record or analytics events, email us at
             <a href="mailto:contact.omega23@gmail.com">contact.omega23@gmail.com</a> and we will respond within 30 days.
             Where the GDPR applies, we process purchase data to perform our contract with you (providing the Pro access
-            you bought). On Android, personalized ads are shown only with your consent where the law requires it, and you
+            you bought), and we use analytics events based on our legitimate interest in understanding how the App is used
+            and advertising it efficiently; you can object at any time by emailing us. On Android, personalized ads are
+            shown only with your consent where the law requires it, and you
             can withdraw it at any time in <strong>Settings → Ad privacy choices</strong>.
         </p>
 
