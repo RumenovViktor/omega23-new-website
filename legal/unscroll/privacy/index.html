@@ -41,12 +41,13 @@
       <li>We have no accounts, so we never ask for your name or email to use the app.</li>
       <li>We collect limited analytics about how the app itself is working, and our subscription provider handles your purchase status.</li>
       <li>We don't sell your data. To measure our own ads, Meta and Google learn when the app is installed or opened and when you subscribe, and Apple tells us if an Apple Ads ad led you to the app. Your usage and Screen Time data are never part of this.</li>
-      <li>The app asks before tracking you. If you say no, Meta and Google only use this for grouped, anonymous ad measurement.</li>
+      <li>On iPhone, the app asks before tracking you. If you say no, Meta and Google only use this for grouped, anonymous ad measurement. On Android, you control this with your phone's advertising ID setting (see <a href="#android">On Android</a>).</li>
     </ul>
   </div>
 
   <h2>Who we are</h2>
   <p>Zuzzo is provided by Omega 23 EOOD, Georgi Benkovski 14, 1000 Sofia, Bulgaria ("we", "us"). We are the controller of the personal data described here. You can reach us at <a href="mailto:contact.omega23@gmail.com">contact.omega23@gmail.com</a>.</p>
+  <p>This policy covers Zuzzo on iPhone and Android. Where Android works differently, it's explained in <a href="#android">On Android</a>.</p>
 
   <h2>What stays on your phone</h2>
   <p>The app stores the following on your device only. We can't see it, and it isn't sent to us or to our providers:</p>
@@ -59,7 +60,7 @@
   <p>Zuzzo uses Apple's Screen Time (Family Controls) framework. When you pick apps to block, Apple gives the app private tokens instead of app names, so we can't see which apps you chose. The app gets your usage only as on-device signals that a time threshold has been reached.</p>
   <p>Data from Apple's Screen Time framework is used only to provide the app's features to you. We don't share it, use it for advertising or advertising measurement, or give it to data brokers.</p>
 
-  <h2>What we collect</h2>
+  <h2 id="collect">What we collect</h2>
   <div class="table-wrap">
   <table>
     <thead><tr><th>Data</th><th>Why</th><th>Who handles it</th></tr></thead>
@@ -117,16 +118,30 @@
   </ul>
 
   <h2 id="deletion">Your choices and rights</h2>
-  <p>To erase everything stored on your phone, open <strong>Me → Delete my data</strong> in the app. This also lifts all blocks, clears the app's pending notifications and resets your anonymous analytics ID. Deleting your data doesn't cancel your subscription. To do that, go to your Apple account's subscription settings.</p>
+  <p>To erase everything stored on your phone, open <strong>Me → Delete my data</strong> in the app. This also lifts all blocks, clears the app's pending notifications and resets your anonymous analytics ID. Deleting your data doesn't cancel your subscription. To do that, go to your Apple account's subscription settings, or on Android, Google Play → Payments &amp; subscriptions.</p>
   <p>Delete my data can't erase analytics events, purchase records or ad measurement events already sent to our providers, Meta or Google. These aren't tied to your name, so we may need help identifying them. Contact us and we'll do what we can.</p>
   <p>If you're in the EEA or UK, you have the right to access, correct, delete, restrict or object to the processing of your personal data, and to data portability. You can also complain to a data protection authority. In Bulgaria, that's the <a href="https://cpdp.bg/en/">Commission for Personal Data Protection</a>. To exercise a right, email us. Other privacy laws may give you similar rights wherever you live.</p>
 
   <h2>Permissions</h2>
   <ul>
-    <li><strong>Screen Time:</strong> needed to block the apps you choose. You can turn it off in iPhone Settings, and blocks stop.</li>
+    <li><strong>Screen Time (iPhone):</strong> needed to block the apps you choose. You can turn it off in iPhone Settings, and blocks stop.</li>
+    <li><strong>Usage access and Display over other apps (Android):</strong> needed to block the apps you choose. See <a href="#android">On Android</a>.</li>
     <li><strong>Notifications:</strong> used for unlock requests, reminders and summaries. These are created on your phone, not sent from our servers.</li>
-    <li><strong>Tracking:</strong> lets Meta and Google link your install and subscription to the ad you saw. Optional; the app works the same either way. Change it in iPhone Settings → Privacy &amp; Security → Tracking.</li>
+    <li><strong>Tracking (iPhone):</strong> lets Meta and Google link your install and subscription to the ad you saw. Optional; the app works the same either way. Change it in iPhone Settings → Privacy &amp; Security → Tracking.</li>
   </ul>
+
+  <h2 id="android">On Android</h2>
+  <p>Android has no Screen Time, so Zuzzo blocks apps in its own way. Everything below stays on your phone, like the rest of your Zuzzo data:</p>
+  <ul>
+    <li><strong>Usage access:</strong> lets Zuzzo see which app is open and how long you've used the apps you chose, so it can block them on schedule and count your time. This is read on your phone and never sent to us or to our providers.</li>
+    <li><strong>Display over other apps:</strong> lets Zuzzo show its block screen over an app that's napping.</li>
+    <li><strong>An always-on service:</strong> keeps your plans working while Zuzzo is closed and after your phone restarts. Its notification shows that your plans are on.</li>
+    <li><strong>Your list of apps:</strong> to let you pick apps to block, Zuzzo reads the names and icons of the apps on your phone. The list and the apps you pick never leave your phone.</li>
+  </ul>
+  <p>You can turn off Usage access or Display over other apps at any time in Android Settings, and blocks stop.</p>
+  <p><strong>Advertising ID.</strong> Android doesn't ask a tracking question like iPhone does. Instead, Meta's software, Google Analytics for Firebase and RevenueCat receive your phone's advertising ID, unless you've turned it off, and use it as described in <a href="#collect">What we collect</a>: to measure which of our ads brought you to the app. You can reset or delete your advertising ID at any time in Android Settings (usually <strong>Settings → Privacy → Ads</strong>, or <strong>Settings → Google → Ads</strong>). Once it's deleted, our providers no longer receive it, and the app works the same.</p>
+  <p><strong>Payments</strong> on Android are handled entirely by Google Play. We never see your payment details. Google's handling of your data is covered by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. To cancel a subscription, go to Google Play → Payments &amp; subscriptions. Deleting your data in the app doesn't cancel it.</p>
+  <p>Apple Ads attribution and the TestFlight or App Store detail in product analytics apply only on iPhone.</p>
 
   <h2>Children</h2>
   <p>Zuzzo is not directed at children under 13, and we don't knowingly collect their personal data. If you believe a child has used the app in a way that gave us their data, contact us.</p>
