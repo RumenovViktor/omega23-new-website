@@ -39,7 +39,8 @@
             at a time, on your phone. Your photos never leave your device, and we never see them. There are no accounts. If you buy
             Gleam Pro, purchase information is used to unlock it. To see how the App is used and which of our Google ads
             lead to purchases, the App sends anonymous usage events to Google Analytics for Firebase (see section 1.6)
-            and usage events to PostHog (see section 1.7), never your photos. On Android, the free plan shows ads from Google (see section 1.5). The iPhone App has no
+            and usage events to PostHog (see section 1.7), never your photos. In Europe, from version 2.1.0, it does this only
+            if you agree. On Android, the free plan shows ads from Google (see section 1.5). The iPhone App has no
             ads.
         </div>
 
@@ -81,7 +82,8 @@
             and your streak, your onboarding choices, and App settings.
         </p>
         <p>
-            The App also keeps a random analytics ID on your device, which is sent with usage events (see section 1.7).
+            The App also keeps random analytics IDs on your device, which are sent with usage events (see sections 1.6 and
+            1.7). In Europe, it does this only if you agree.
         </p>
 
         <h3>1.3 Purchase information</h3>
@@ -131,6 +133,15 @@
 
         <h3>1.6 App analytics (Google Analytics for Firebase)</h3>
         <p>
+            <strong>In Europe, we ask first.</strong> From version 2.1.0, if your phone&apos;s region or time zone is in the
+            EEA, the UK or Switzerland, the App asks whether you want to share usage statistics. Unless you agree, it sends
+            no events to Firebase or PostHog, and it works the same either way. You can change your answer at any time in
+            <strong>Settings → Share usage statistics</strong>. Turning it off stops the events and erases the analytics IDs
+            from your device. The App checks your region on your phone, without using your location. Whatever you answer,
+            Google&apos;s Firebase software creates a random installation ID when the App starts; without your agreement, we
+            don&apos;t use it for analytics.
+        </p>
+        <p>
             On iPhone and Android, the App uses Google Analytics for Firebase, a service of Google, to understand how
             people use the App and to measure which of our Google ads lead to purchases. It sends events such as:
         </p>
@@ -151,15 +162,16 @@
             in them.
         </p>
         <p>
-            In the EEA, the UK and Switzerland, your events are not used for advertising unless you agree: by default,
-            Google uses them only for analytics and for grouped, modeled measurement of our ads, never to target ads to
-            you. On Android, the choices you make in Google&apos;s consent form (section 1.5) replace this default. To
-            stop analytics entirely, delete the App, or email us and we&apos;ll help with any events already sent.
+            If you agree in the EEA, the UK or Switzerland, your events are still not used to target ads to you: by default,
+            Google uses them only for analytics and for grouped, modeled measurement of our ads. On Android, the choices you
+            make in Google&apos;s consent form for ads (section 1.5) replace this default. Versions before 2.1.0 don&apos;t ask
+            and send Firebase events; update the App to be asked. Outside Europe, to stop analytics, delete the App, or
+            email us and we&apos;ll help with any events already sent.
         </p>
 
         <h3>1.7 Usage statistics (PostHog)</h3>
         <p>
-            On iPhone and Android, the App sends usage events to PostHog, Inc., which processes them on our behalf in the
+            On iPhone and Android, and in Europe only if you agree (see section 1.6), the App sends usage events to PostHog, Inc., which processes them on our behalf in the
             United States. They help us see where people get stuck, so we can make the App easier to use. They include:
         </p>
         <ul>
@@ -180,7 +192,8 @@
         </p>
         <p>
             <strong>Settings → Delete my data</strong> erases this ID from your device. If you keep using the App, a new one
-            is created that is not connected to the old one. To object to this processing, email us.
+            is created that is not connected to the old one (in Europe, only if you agree again). To object to this
+            processing, email us.
         </p>
 
         <h2>2. Where your data is processed and stored</h2>
@@ -301,8 +314,9 @@
             control them directly. For your purchase record or analytics events, email us at
             <a href="mailto:contact.omega23@gmail.com">contact.omega23@gmail.com</a> and we will respond within 30 days.
             Where the GDPR applies, we process purchase data to perform our contract with you (providing the Pro access
-            you bought), and we use analytics events based on our legitimate interest in understanding how the App is used
-            and advertising it efficiently; you can object at any time by emailing us. On Android, personalized ads are
+            you bought), and we use analytics events based on your consent, which you can withdraw at any time in
+            <strong>Settings → Share usage statistics</strong>. Versions before 2.1.0 rely on our legitimate interest in
+            understanding how the App is used and advertising it efficiently; you can object by emailing us. On Android, personalized ads are
             shown only with your consent where the law requires it, and you
             can withdraw it at any time in <strong>Settings → Ad privacy choices</strong>.
         </p>
